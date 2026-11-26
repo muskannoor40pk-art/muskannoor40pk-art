@@ -98,7 +98,8 @@ I have set up an automated workflow using n8n that automatically generates and d
 - Tribute Page — https://muskannoor40pk-art.github.io/Tribute-Page/
 - Donation Form — https://muskannoor40pk-art.github.io/my-first-website/donation.html
 - Blog — https://muskannoor40pk-art.github.io/my-blog/
-
+###JAVA SCRIPT PROJECTS
+- Build A Greeting Bot — https://muskannoor40pk-art.github.io/BUILT-A-GREETING-BOT/ 
 (These are the project demos I’ve published through GitHub Pages.)
 
 ## How to view projects locally
