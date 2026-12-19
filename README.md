@@ -18,6 +18,7 @@ Salam! Main Muskan — front-end developer specializing in responsive HTML, CSS,
 I have set up an automated workflow using n8n that automatically generates and deploys multi-language currency converter repositories (supporting languages like Turkish and Chinese) twice a day—morning and evening. This project combines my front-end development skills with workflow automation to build scalable tech solutions.
 
 ## Featured Projects / نمایاں پروجیکٹس
+
 ### **Automated Live Projects & Demos**
 * [Turkish Currency Converter (Auto-Generated)](https://muskannoor40pk-art.github.io/turkish-currency-converter-20261022-1058/)
 * [Chinese Personal Accounting Assitant (Auto-Generated)](https://muskannoor40pk-art.github.io/chinese-expense-tracker-20261022-1800/))
@@ -47,6 +48,11 @@ I have set up an automated workflow using n8n that automatically generates and d
 ### GIST Remote Internship Projects
 * Gist Muskan Portfolio — Live demo: https://muskannoor40pk-art.github.io/Muskan-Noor-Web-Developer/
   
+### Web Development Projects live demos
+- Muskan Portfolio  — Live demo: https://muskannoor40pk-art.github.io/Muskan-Portfolio/
+- Cafe Menu — Live demo: https://muskannoor40pk-art.github.io/Cafe-Menu-/
+- Product Landing Page — Live demo: https://muskannoor40pk-art.github.io/Product-Landing-Page/
+   
 ### Most important live demos
 - Technical Documentation Page — Live demo: https://muskannoor40pk-art.github.io/Technical-Documentation-Page/#Introduction
 - Book Inventory — Live demo: https://muskannoor40pk-art.github.io/Book-Inventory/
@@ -60,13 +66,8 @@ I have set up an automated workflow using n8n that automatically generates and d
 - Photo Gallery — Live demo: https://muskannoor40pk-art.github.io/Photo-Gallery/
 - Game Settings Panel — Live demo: https://muskannoor40pk-art.github.io/Game-Settings-Panel/
 - Business Card — Live demo: https://muskannoor40pk-art.github.io/Business-Card/
-
-### Web Development Projects live demos
-- Muskan Portfolio  — Live demo: https://muskannoor40pk-art.github.io/Muskan-Portfolio/
-- Cafe Menu — Live demo: https://muskannoor40pk-art.github.io/Cafe-Menu-/
-- Product Landing Page — Live demo: https://muskannoor40pk-art.github.io/Product-Landing-Page/
   
- ### JAVA SCRIPT PROJECTS
+### JAVA SCRIPT PROJECTS
 - Build A Greeting Bot — https://muskannoor40pk-art.github.io/BUILT-A-GREETING-BOT/
 
 ### Full live project list
