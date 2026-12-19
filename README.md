@@ -44,6 +44,9 @@ I have set up an automated workflow using n8n that automatically generates and d
 * [Currency Converter - Chinese (Simplified) (Auto-Generated)](https://muskannoor40pk-art.github.io/chinese-currency-converter-20261102-0900/)
 * [Quiz App - Spanish (Auto-Generated)](https://muskannoor40pk-art.github.io/spanish-quiz-app-20261103-1050/)
 
+### GIST Remote Internship Projects
+* Gist Muskan Portfolio — Live demo: https://muskannoor40pk-art.github.io/Muskan-Noor-Web-Developer/
+  
 ### Most important live demos
 - Technical Documentation Page — Live demo: https://muskannoor40pk-art.github.io/Technical-Documentation-Page/#Introduction
 - Book Inventory — Live demo: https://muskannoor40pk-art.github.io/Book-Inventory/
