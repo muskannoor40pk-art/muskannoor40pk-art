@@ -59,7 +59,7 @@ I have set up an automated workflow using n8n that automatically generates and d
 - Business Card — Live demo: https://muskannoor40pk-art.github.io/Business-Card/
 
 ### Web Development Projects live demos
-- Product Landing Page — Live demo: https://muskannoor40pk-art.github.io/Product-Landing-Page/
+- Muskan Portfolio  — Live demo: https://muskannoor40pk-art.github.io/Muskan-Portfolio/
 - Cafe Menu — Live demo: https://muskannoor40pk-art.github.io/Cafe-Menu-/
 - Product Landing Page — Live demo: https://muskannoor40pk-art.github.io/Product-Landing-Page/
   
