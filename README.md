@@ -52,6 +52,7 @@ I have set up an automated workflow using n8n that automatically generates and d
   
 ### Web Development Projects live demos
 - Muskan Portfolio  — Live demo: https://muskannoor40pk-art.github.io/Muskan-Portfolio/
+- Problem Solving Website  — Live demo: https://muskannoor40pk-art.github.io/Problem-Solution-Website/
 - Cafe Menu — Live demo: https://muskannoor40pk-art.github.io/Cafe-Menu-/
 - Product Landing Page — Live demo: https://muskannoor40pk-art.github.io/Product-Landing-Page/
    
