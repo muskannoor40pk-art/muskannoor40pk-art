@@ -7,9 +7,7 @@ I build responsive websites, UI components, and automated workflows that turn re
 ---
 
 ## About / مختصر تعارف
-- Front-end developer — Responsive design, accessibility basics, small web apps and UI components.
-- Main chhote, practical projects banati hoon jo jaldi se demo ke liye khol sakein.
-- I build small static web experiences, UI components, and mini webpages to practice front-end skills and improve accessibility.
+I am a self-employed front-end web developer and automation freelancer specializing in responsive websites, clean UI components, and **n8n** workflows. Currently pursuing my BS in Computer Science at Virtual University of Pakistan, I focus on building practical, accessible web projects that are fast to deploy and easy to demo.
 
 ## Skills
 - **Frontend:** HTML5, CSS3, JavaScript (ES6+), Responsive Design, Accessibility (WCAG basics), Bootstrap Icons
