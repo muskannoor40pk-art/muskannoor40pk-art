@@ -62,6 +62,7 @@ I build practical **n8n** workflows to save time and automate repetitive digital
 - Problem Solving Website  — Live demo: https://muskannoor40pk-art.github.io/Problem-Solution-Website/
 - Cafe Menu — Live demo: https://muskannoor40pk-art.github.io/Cafe-Menu-/
 - Product Landing Page — Live demo: https://muskannoor40pk-art.github.io/Product-Landing-Page/
+- Build A Greeting Bot — https://muskannoor40pk-art.github.io/BUILT-A-GREETING-BOT/
    
 ### Most important live demos
 - Technical Documentation Page — Live demo: https://muskannoor40pk-art.github.io/Technical-Documentation-Page/#Introduction
@@ -77,9 +78,6 @@ I build practical **n8n** workflows to save time and automate repetitive digital
 - Game Settings Panel — Live demo: https://muskannoor40pk-art.github.io/Game-Settings-Panel/
 - Business Card — Live demo: https://muskannoor40pk-art.github.io/Business-Card/
   
-### JAVA SCRIPT PROJECTS
-- Build A Greeting Bot — https://muskannoor40pk-art.github.io/BUILT-A-GREETING-BOT/
-
 ### Full live project list
 - The Daily Chronicle — https://muskannoor40pk-art.github.io/Design-a-Newspaper-Layout/
 - Availability Table — https://muskannoor40pk-art.github.io/Build-an-Availability-Table/
