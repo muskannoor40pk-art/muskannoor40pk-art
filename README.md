@@ -1,6 +1,8 @@
-# Muskan Noor (Muskan) 👋
+# Muskan Noor 👋
 
-Salam! Main Muskan — front-end developer specializing in responsive HTML, CSS, and JavaScript. Yeh mera portfolio/profile README hai jahan main apne featured projects, live demos, contact links aur skills dikhati hoon.
+Front-End Web Developer & Automation Freelancer (HTML5, CSS3, JavaScript, n8n) | BSCS Student @ Virtual University of Pakistan
+
+I build responsive websites, UI components, and automated workflows that turn repetitive tasks into fast, practical web experiences.
 
 ---
 
@@ -9,15 +11,22 @@ Salam! Main Muskan — front-end developer specializing in responsive HTML, CSS,
 - Main chhote, practical projects banati hoon jo jaldi se demo ke liye khol sakein.
 - I build small static web experiences, UI components, and mini webpages to practice front-end skills and improve accessibility.
 
-## Skills / مہارت
-- HTML5 • CSS3 • JavaScript
-- Responsive Design • GitHub Pages
-- Basic accessibility practices
-- UI layout and component styling
-### **Automated Multi-Language Projects**
-I have set up an automated workflow using n8n that automatically generates and deploys multi-language currency converter repositories (supporting languages like Turkish and Chinese) twice a day—morning and evening. This project combines my front-end development skills with workflow automation to build scalable tech solutions.
+## Skills
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), Responsive Design, Accessibility (WCAG basics), Bootstrap Icons
+- **Learning & Tooling:** React (Vite + Node.js), Git & GitHub, GitHub Pages, VS Code
+- **Automation & Design:** n8n Workflows, Canva, CapCut, Picsart
 
-## Featured Projects / نمایاں پروجیکٹس
+## Automation Workflows (n8n)
+I build practical **n8n** workflows to save time and automate repetitive digital tasks:
+- **Email Automation:** Automated email auto-replies and client outreach workflows to streamline communication.
+- **LinkedIn Automation:** Scheduled posting workflow (automated daily posts at 10:00 AM) to maintain a consistent online presence.
+- **GitHub Automation:** Automated repository creation and deployment workflows for multi-language mini web projects twice a day.
+- **WhatsApp Automation:** Automated messaging/notification flows for quick updates and client follow-ups.
+
+## Featured Projects & Work
+- **Automated Multi-Language Currency Projects (n8n):** Workflow setup for generating and deploying currency converter repositories (including Turkish and Chinese language support).
+- **Responsive UI & Mini Apps:** Custom layouts, JavaScript Mini Calculator, documentation pages, and front-end UI practice builds.
+- **freeCodeCamp Responsive Web Design:** Completed certification projects, labs, and workshops.
 
 ### **Automated Live Projects & Demos**
 * [Turkish Currency Converter (Auto-Generated)](https://muskannoor40pk-art.github.io/turkish-currency-converter-20261022-1058/)
