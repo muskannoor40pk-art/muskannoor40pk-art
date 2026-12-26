@@ -59,6 +59,7 @@ I build practical **n8n** workflows to save time and automate repetitive digital
   
 ### Web Development Projects live demos
 - Muskan Portfolio  — Live demo: https://muskannoor40pk-art.github.io/Muskan-Portfolio/
+- Aurora Technologies Company Website — Live demo: https://muskannoor40pk-art.github.io/Aurora-Technologies-/
 - Problem Solving Website  — Live demo: https://muskannoor40pk-art.github.io/Problem-Solution-Website/
 - My First Websites — Live demo: https://muskannoor40pk-art.github.io/My-first-websites/
 - Registration Form — Live demo: https://muskannoor40pk-art.github.io/Registration-Form/
