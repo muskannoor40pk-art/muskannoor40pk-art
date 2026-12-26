@@ -59,8 +59,8 @@ I build practical **n8n** workflows to save time and automate repetitive digital
   
 ### Web Development Projects live demos
 - Muskan Portfolio  — Live demo: https://muskannoor40pk-art.github.io/Muskan-Portfolio/
+- Student Portal — Live demo: https://muskannoor40pk-art.github.io/Student-Progress/
 - Aurora Technologies Company Website — Live demo: https://muskannoor40pk-art.github.io/Aurora-Technologies-/
-- Direct order for website — Live demo: https://lovable.dev/projects/04465973-38a1-4b14-ab84-d2df39a12b72
 - Problem Solving Website  — Live demo: https://muskannoor40pk-art.github.io/Problem-Solution-Website/
 - My First Websites — Live demo: https://muskannoor40pk-art.github.io/My-first-websites/
 - Registration Form — Live demo: https://muskannoor40pk-art.github.io/Registration-Form/
@@ -81,6 +81,7 @@ I build practical **n8n** workflows to save time and automate repetitive digital
 - Photo Gallery — Live demo: https://muskannoor40pk-art.github.io/Photo-Gallery/
 - Game Settings Panel — Live demo: https://muskannoor40pk-art.github.io/Game-Settings-Panel/
 - Business Card — Live demo: https://muskannoor40pk-art.github.io/Business-Card/
+- Direct order for website — Live demo: https://lovable.dev/projects/04465973-38a1-4b14-ab84-d2df39a12b72
   
 ### Full live project list
 - The Daily Chronicle — https://muskannoor40pk-art.github.io/Design-a-Newspaper-Layout/
