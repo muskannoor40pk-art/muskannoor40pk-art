@@ -28,6 +28,7 @@ I build practical **n8n** workflows to save time and automate repetitive digital
 
 ### **Automated Live Projects & Demos**
 * [Turkish Currency Converter (Auto-Generated)](https://muskannoor40pk-art.github.io/turkish-currency-converter-20261022-1058/)
+* [Chinese task manager (Auto-Generated)](https://muskannoor40pk-art.github.io/chinese-task-manager-dashboard-20261231-1250/)
 * [Chinese Personal Accounting Assitant (Auto-Generated)](https://muskannoor40pk-art.github.io/chinese-expense-tracker-20261022-1800/))
 * [Japanese Quiz App (Auto-Generated)](https://muskannoor40pk-art.github.io/japanese-quiz-app-20261023-0900/)
 * [Habit Tracker German (Auto-Generated)](https://muskannoor40pk-art.github.io/german-habit-tracker-20261024-0900/)
